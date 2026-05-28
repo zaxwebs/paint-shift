@@ -41,6 +41,7 @@
 					id="candidate"
 					label="Color I want"
 					value={$previewState.candidateHex}
+					savedColorPicker
 					onValueChange={updateCandidateHex}
 				/>
 

@@ -12,7 +12,7 @@
 
 <span
 	class={cn(
-		'inline-flex min-h-6 items-center rounded-full bg-[#dbe9e3] px-2.5 text-xs font-semibold text-[#224a40]',
+		'inline-flex min-h-6 items-center rounded-full bg-[#e2e8f0] px-2.5 text-xs font-semibold text-[#334155]',
 		className
 	)}
 >

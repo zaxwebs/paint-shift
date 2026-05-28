@@ -40,7 +40,7 @@
 	.paint-slider::-webkit-slider-runnable-track {
 		height: 8px;
 		border-radius: 999px;
-		background: linear-gradient(90deg, #b8c8ce, #e6ded0, #c78a65);
+		background: linear-gradient(90deg, #cbd5e1, #94a3b8, #475569);
 	}
 
 	.paint-slider::-webkit-slider-thumb {
@@ -56,7 +56,7 @@
 	.paint-slider::-moz-range-track {
 		height: 8px;
 		border-radius: 999px;
-		background: linear-gradient(90deg, #b8c8ce, #e6ded0, #c78a65);
+		background: linear-gradient(90deg, #cbd5e1, #94a3b8, #475569);
 	}
 
 	.paint-slider::-moz-range-thumb {

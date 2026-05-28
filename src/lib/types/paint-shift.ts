@@ -35,3 +35,12 @@ export type PreviewState = {
 	candidateHex: string;
 	updatedAt: string;
 };
+
+export type SavedColor = {
+	id: string;
+	name: string;
+	hex: string;
+	createdAt: string;
+	updatedAt: string;
+	lastUsedAt?: string;
+};

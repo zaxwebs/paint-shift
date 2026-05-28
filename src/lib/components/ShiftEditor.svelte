@@ -42,6 +42,7 @@
 				id="known"
 				label="Color I picked"
 				value={$draftShift.knownHex}
+				savedColorPicker
 				onValueChange={updateDraftKnown}
 			/>
 
